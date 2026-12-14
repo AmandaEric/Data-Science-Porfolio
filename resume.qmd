@@ -18,7 +18,7 @@ Computer Science student who enjoys solving problems with code and data. Experie
 `Current`
 __Brigham Young University–Idaho__, Rexburg, ID
 
-- B.S. Computer Science (in progress)
+- B.S. Computer Science (in progress) Projected to Graduate Spring 2027
 - Relevant coursework: Applied Programming (CSE 310), Data Science Programming (DS 250), Programming with Classes (CSE 210), Web Fundamentals (WDD 130, WDD 131)
 
 ## Technical Skills
