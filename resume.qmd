@@ -1,89 +1,77 @@
 ---
-layout: cv
-title: Isaac Newtons's CV
+title: "Amanda Ericson — Resume"
+toc: true
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
+# Amanda Ericson
 
+Computer Science student at Brigham Young University–Idaho, interested in data science, data analytics, software development, and artificial intelligence.
 
-## Currently
+[GitHub](https://github.com/AmandaEric) | [LinkedIn](https://www.linkedin.com/in/amanda-ericson-7034b5351/)
 
-Standing on the shoulders of giants
+## Summary
 
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Computer Science student who enjoys solving problems with code and data. Experienced with Python data analysis (Pandas, Matplotlib), relational databases and SQL, and full-stack web development. Currently building an AI-powered testing platform and looking for internship opportunities to gain professional experience.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Current`
+__Brigham Young University–Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- B.S. Computer Science (in progress)
+- Relevant coursework: Applied Programming (CSE 310), Data Science Programming (DS 250), Programming with Classes (CSE 210), Web Fundamentals (WDD 130, WDD 131)
 
-- Sizar
+## Technical Skills
 
-`1667 - death`
-__Trinity College, Cambridge__
+**Programming Languages:** Python, SQL, C#, C++, JavaScript
 
-- Fellow
+**Data Science & Analysis:** Pandas, Matplotlib, data cleaning, grouping and aggregation, data visualization
 
+**Databases:** MySQL, MySQL Workbench, SQLite, relational schema design, joins
 
+**Web Development:** HTML, CSS, JavaScript, Node.js, Chrome extensions
 
-## Awards
+**Tools:** Git & GitHub, VS Code, Quarto, Xcode, MIT App Inventor
 
-`2012`
-President, *Royal Society*, London, UK
+## Projects
 
-Associate, *French Academy of Science*, Paris, France
+`2026`
+__AINT — Artificial Intelligent Testing Center__ · [GitHub](https://github.com/AmandaEric/AINT_2026)
 
+- Building an AI-powered platform that helps schools create and administer exams.
+- AI generates follow-up questions, evaluates and grades answers, and writes feedback for students.
+- Includes customizable tests and grading guidelines, voice and text interaction, photo answers, and a Chrome extension for exam monitoring.
+- Built with Node.js, JavaScript, and a SQL database with migrations.
 
+`2026`
+__D1 Women's Wrestling Data Analysis__ · [GitHub](https://github.com/AmandaEric/Sprint3-Data-Analysis)
 
-## Publications
+- Analyzed 2025 NCAA Division 1 women's wrestling top-3 finishers by weight class using Python and Pandas.
+- Grouped, filtered, sorted, and aggregated wins, points, and takedowns by school.
+- Visualized total wins by school with Matplotlib.
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+`2026`
+__Job Application Database__ · [GitHub](https://github.com/AmandaEric/SQLSprint4)
 
-### Journals
+- Designed a relational MySQL database with Users, Companies, Jobs, and Applications tables.
+- Wrote queries using inserts, updates, deletes, and joins across related tables.
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+`2026`
+__What Am I Due-ing — Canvas Chrome Extension__ (team of 5) · [GitHub](https://github.com/GhostyBroski/What-am-I-Due-ing)
 
-`1669`
-Lectiones opticæ.
+- Chrome extension that syncs with Canvas to show upcoming assignments, announcements, and a calendar.
+- Features filtering, per-course progress rings, and a Canvas API integration.
 
-etc. etc. etc.
+`2026`
+__C++ Web Scraper__ · [GitHub](https://github.com/AmandaEric/C-WebScraper)
 
-### Patents
+- Built a C++ program using libcurl and gumbo-parser to download a web page and count occurrences of a target word.
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+`2026`
+__Travel Planner Mobile App__ · [GitHub](https://github.com/AmandaEric/Mobile-App-Sprint-2)
 
+- Built a travel packing checklist app in MIT App Inventor with timed automatic removal of completed items.
 
-## Occupation
+## Goals
 
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+Seeking internships and collaborative projects in data science, data analytics, or software engineering.
